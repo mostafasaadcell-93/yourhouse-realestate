@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your House</title>
+<meta name="description" content="Your House: apartments, villas and lands to buy and sell, in Lebanon, Dubai and Greece. Find your dream home today.">
+<meta name="theme-color" content="#121214">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your House">
+<meta property="og:title" content="Your House | Elite Real Estate Solutions">
+<meta property="og:description" content="Apartments, villas and lands to buy and sell. Find your dream home today.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="preload" as="image" href="assets/media/living-red.webp" fetchpriority="high">
+<script>
+  (function () {
+    var h = document.documentElement; h.classList.add("js");
+    var seen = false;
+    try { seen = sessionStorage.getItem("yh2-intro") === "1"; } catch (e) {}
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!seen && !still) h.classList.add("show-intro", "intro-playing");
+    var lang = "en";
+    try { lang = localStorage.getItem("yh2-lang") === "ar" ? "ar" : "en"; } catch (e) {}
+    if (lang === "ar") { h.lang = "ar"; h.dir = "rtl"; }
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Your House",
+  "description": "Apartments, villas and lands to buy and sell. Elite real estate solutions.",
+  "telephone": ["+96181008022"],
+  "address": [{ "@type": "PostalAddress", "addressLocality": "Hazmieh", "addressCountry": "LB" }],
+  "sameAs": ["https://instagram.com/yourhouse_lb"]
+}
+</script>
+<script>
+  /* Visit counter: Vercel Web Analytics, loaded only on the live site (enable Analytics in the Vercel project) */
+  if (!/claude\.ai|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname)) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    var va = document.createElement("script"); va.defer = true; va.src = "/_vercel/insights/script.js"; document.head.appendChild(va);
+  }
+</script>
+</head>
+<body>
+
+<!-- Opening intro: the mark rises as if built, the horizon arcs draw, the name settles, then the panel lifts -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-stage">
+    <img class="intro-mark" src="assets/img/mark-gold.png" alt="" width="480" height="200">
+    <svg class="intro-arcs" viewBox="0 0 600 40"><path d="M10 26 Q300 -6 590 26" fill="none" stroke="currentColor" stroke-width="2.2" pathLength="1"/><path d="M70 34 Q300 12 530 34" fill="none" stroke="currentColor" stroke-width="1.2" pathLength="1"/></svg>
+    <p class="intro-name"><span>Your House</span><small>Elite Real Estate Solutions</small></p>
+  </div>
+  <p class="intro-skip">Tap to skip</p>
+</div>
+
+<!-- Shared drawings: the horizon arcs, and a gold elevation used until a property has photos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arcs" viewBox="0 0 600 40">
+    <path d="M10 26 Q300 -6 590 26" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M70 34 Q300 12 530 34" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  </symbol>
+  <symbol id="elevation" viewBox="0 0 400 260">
+    <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="miter">
+      <path d="M20 222 H380"/>
+      <path d="M48 222 V128 H214 V222"/>
+      <path d="M36 128 H232"/>
+      <path d="M118 128 V66 H330 V222"/>
+      <path d="M104 66 H346"/>
+      <path d="M214 222 V150 H330"/>
+      <path d="M134 80 H312 V114 H134 Z"/>
+      <path d="M164 80 V114 M194 80 V114 M224 80 V114 M254 80 V114 M284 80 V114"/>
+      <path d="M66 146 H196 V206 H66 Z"/>
+      <path d="M109 146 V206 M152 146 V206"/>
+      <path d="M232 164 H312 V222"/>
+      <path d="M350 222 V170 M350 170 c-14 -10 -26 -4 -34 2 M350 170 c10 -14 24 -12 32 -6 M350 170 c-4 -16 4 -26 12 -28"/>
+      <path d="M20 236 Q200 214 380 236" stroke-width="1"/>
+    </g>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="shell bar">
+    <a class="brand" href="#home" data-go="home" aria-label="Your House, home">
+      <span class="brand-mark"><img src="assets/img/mark-dark.png" alt="" width="480" height="200"></span>
+      <span class="wordmark shine"><span>Your House</span><small>Elite Real Estate Solutions</small></span>
+    </a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#home" data-go="home" data-tab="home">Home</a>
+      <a href="#properties" data-go="properties" data-tab="properties">Properties</a>
+      <a href="#about" data-go="about" data-tab="about">About us</a>
+      <a href="#contact" data-go="contact" data-tab="contact">Contact us</a>
+    </nav>
+    <a class="saved-link" href="#saved" data-go="saved" aria-label="Saved properties">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1Z"/></svg>
+      <span data-saved-count>0</span>
+    </a>
+    <button class="lang" type="button" data-lang-toggle lang="ar">عربي</button>
+    <button class="btn small" type="button" data-visit>Book a viewing</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HOME ================= -->
+  <section class="view" id="view-home" aria-label="Home">
+    <div class="hero">
+      <div class="hero-copy">
+        <div class="hero-inner">
+          <p class="kicker">Elite real estate solutions</p>
+          <h1 class="display xl">Find your dream home today.</h1>
+          <svg class="arcs" aria-hidden="true"><use href="#arcs"/></svg>
+          <p class="lead">Apartments, villas and lands to buy and sell, in Lebanon, Dubai and Greece.</p>
+          <div class="actions">
+            <a class="btn gold" href="#properties" data-go="properties">View properties</a>
+            <button class="btn line-light" type="button" data-visit>Book a viewing</button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-media" data-hero-slides>
+        <div class="hero-slide frame is-on" data-img="living-red" data-project="open-living" data-eager></div>
+        <div class="hero-slide frame" data-img="hazmieh" data-project="top-floor-hazmieh"></div>
+        <div class="hero-slide frame" data-img="terrace" data-project="valley-terrace"></div>
+        <div class="hero-slide frame" data-img="living-grey" data-project="bright-modern"></div>
+        <a class="hero-tag" data-hero-tag href="#open-living" data-go="open-living"><strong></strong><span></span></a>
+        <div class="hero-ticks" data-hero-ticks aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <div class="finder-wrap shell">
+      <form class="finder" data-finder aria-label="Find your home">
+        <label class="finder-field" for="find-goal"><span>I'm looking to</span>
+          <select id="find-goal" name="goal">
+            <option value="buy">Buy a property</option>
+            <option value="sell">Sell my property</option>
+            <option value="invest">Invest in property</option>
+          </select>
+        </label>
+        <label class="finder-field" for="find-area"><span>Property type</span>
+          <select id="find-area" name="area" data-area-options>
+            <option value="all">All types</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Find homes</button>
+      </form>
+    </div>
+
+    <div class="facts shell" role="list">
+      <div role="listitem"><strong>2 cities</strong><span>Beirut and Dubai</span></div>
+      <div role="listitem"><strong>3 markets</strong><span>Lebanon, Dubai and Greece</span></div>
+      <div role="listitem"><strong>Buy · Sell</strong><span>apartments, villas and lands</span></div>
+      <div role="listitem"><strong data-count-projects>9</strong><span>homes in this preview</span></div>
+    </div>
+
+    <section class="band shell" aria-labelledby="help-title">
+      <h2 class="display l" id="help-title">How we can help</h2>
+      <div class="services">
+        <article class="service">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M6 40h36M10 40V22l14-11 14 11v18M20 40V28h8v12"/></svg>
+          <h3>Buy a home</h3>
+          <p>Browse apartments, duplexes and chalets, and book a viewing in a minute.</p>
+          <a class="link" href="#properties" data-go="properties">See the properties</a>
+        </article>
+        <article class="service">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M8 40h32M12 40V18h24v22M12 26h24M22 18v22M30 10l6 8M18 10l-6 8M18 10h12"/></svg>
+          <h3>Sell your property</h3>
+          <p>Tell us about your apartment, villa or land and we will get back to you.</p>
+          <a class="link" href="#sell" data-go="sell">Tell us about your property</a>
+        </article>
+        <article class="service">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M4 36c8-6 16-6 20-2s12 4 20-2M8 28l8-10 6 6 8-12 10 14M30 12v-6h6"/></svg>
+          <h3>Looking abroad?</h3>
+          <p>We also work in Dubai and Greece. Tell us what you are looking for.</p>
+          <a class="link" href="#contact" data-go="contact">Talk to us</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="band shell" aria-labelledby="home-projects">
+      <div class="head-row">
+        <h2 class="display l" id="home-projects">Our properties</h2>
+        <a class="link" href="#properties" data-go="properties">All properties</a>
+      </div>
+      <div class="features" data-cards></div>
+    </section>
+
+    <section class="wide" aria-labelledby="custom-title">
+      <div class="wide-media frame" data-img="city"></div>
+      <div class="wide-copy">
+        <h2 class="display l" id="custom-title">Apartments, villas and lands</h2>
+        <p>From a top-floor apartment in Hazmieh to a chalet in Faqra. If it is not listed here yet, ask us and we will look for it.</p>
+        <div class="actions">
+          <a class="btn" href="#properties" data-go="properties">View properties</a>
+          <button class="btn line" type="button" data-visit>Book a viewing</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="band shell" aria-labelledby="includes-title">
+      <h2 class="display l" id="includes-title">What we handle</h2>
+      <div class="includes">
+        <div><h3>Apartments</h3><p>Furnished homes, new builds, duplexes and top floors.</p></div>
+        <div><h3>Villas</h3><p>Standalone homes with land and privacy.</p></div>
+        <div><h3>Lands</h3><p>Plots to build on or to keep.</p></div>
+        <div><h3>Under construction</h3><p>Projects still being built, to buy early.</p></div>
+      </div>
+    </section>
+
+    <section class="land" id="sell" aria-labelledby="land-title">
+      <div class="shell band land-grid">
+        <div class="land-copy">
+          <h2 class="display l" id="land-title">Have a property to sell?</h2>
+          <p class="lead">Tell us about it in one minute. We will get back to you on WhatsApp.</p>
+          <ul class="ticks">
+            <li>Apartments, villas and lands</li>
+            <li>In Lebanon and abroad</li>
+            <li>A viewing arranged around your time</li>
+          </ul>
+        </div>
+        <div class="land-card">
+          <div data-land-slot></div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= PROPERTIES ================= -->
+  <section class="view" id="view-properties" aria-labelledby="projects-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <h1 class="display xl" id="projects-title">Properties</h1>
+        <p class="lead">Photos are from Your House reels. Where a listing says Sample, its details are placeholders until the real ones are added.</p>
+      </div>
+    </div>
+    <div class="shell band">
+      <div class="filters" role="group" aria-label="Filter properties" data-filters></div>
+      <div class="rows" data-rows aria-live="polite"></div>
+    </div>
+    <section class="map-band" aria-labelledby="map-title">
+      <div class="shell band map-grid">
+        <div class="map-copy">
+          <h2 class="display l" id="map-title">Where we work</h2>
+          <p class="muted">Two of the homes on this page have a known location: Hazmieh and Faqra. Ask us about any other area.</p>
+          <ul class="map-legend" data-map-legend></ul>
+          <p class="fine-note">Locations on the map are approximate. Open a property in Google Maps for directions.</p>
+        </div>
+        <div class="map-wrap" data-map></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= PROPERTY DETAIL ================= -->
+  <section class="view" id="view-project" hidden>
+    <div class="p-hero" data-p-hero></div>
+    <div class="p-stats" data-p-stats></div>
+    <nav class="p-nav" aria-label="Property sections"><div class="shell p-nav-row" data-p-nav></div></nav>
+    <div data-p-body></div>
+    <div class="shell band more-projects" data-more-wrap>
+      <h2 class="display l">More properties</h2>
+      <div class="features" data-more></div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="view" id="view-about" aria-labelledby="about-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <h1 class="display xl" id="about-title">About us</h1>
+        <p class="lead">Elite real estate solutions, from Beirut to Dubai.</p>
+      </div>
+    </div>
+
+    <div class="shell band about-intro">
+      <div class="since">
+        <strong>3</strong>
+        <span>markets: Lebanon, Dubai and Greece</span>
+      </div>
+      <div class="prose">
+        <p>Your House helps people buy and sell apartments, villas and lands. Find your dream home today.</p>
+        <p>We are based in Hazmieh, Beirut, and we also work in Dubai. New homes are posted first on Instagram, at @yourhouse_lb.</p>
+      </div>
+    </div>
+
+    <div class="process-band">
+      <div class="shell band">
+        <h2 class="display l">How it works</h2>
+        <ol class="process">
+          <li><h3>Tell us what you need</h3><p>The type of home, the area and your budget.</p></li>
+          <li><h3>We shortlist homes</h3><p>We send you the properties that fit.</p></li>
+          <li><h3>Visit together</h3><p>See each home in person at a time that suits you.</p></li>
+          <li><h3>Make it yours</h3><p>We stay with you until the keys are in your hand.</p></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="shell band offices" data-offices></div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="view" id="view-contact" aria-labelledby="contact-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <h1 class="display xl" id="contact-title">Contact us</h1>
+        <p class="lead">Book a viewing, or ask about any property.</p>
+      </div>
+    </div>
+    <div class="shell band contact-grid">
+      <div class="contact-info">
+        <div>
+          <h2 class="display m">Call or WhatsApp</h2>
+          <ul class="phones" data-phones></ul>
+        </div>
+        <div>
+          <h2 class="display m">Where we are</h2>
+          <ul class="office-list" data-office-list></ul>
+        </div>
+        <div>
+          <h2 class="display m">Follow our listings</h2>
+          <p><a class="link" data-ig target="_blank" rel="noopener"></a></p>
+        </div>
+      </div>
+      <div class="form-card">
+        <h2 class="display m">Book a viewing</h2>
+        <p class="muted">Tell us when suits you. Your request opens in WhatsApp, ready to send.</p>
+        <div data-form-slot="contact"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="shell cta-inner">
+    <div>
+      <h2 class="display l" id="cta-title">See the homes in person.</h2>
+      <p>We walk you through each home and answer your questions.</p>
+    </div>
+    <button class="btn gold" type="button" data-visit>Book a viewing</button>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="shell foot">
+    <div class="foot-brand">
+      <img src="assets/img/mark-gold.png" alt="" width="480" height="200" loading="lazy">
+      <span class="wordmark light"><span>Your House</span><small>Elite Real Estate Solutions</small></span>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#home" data-go="home">Home</a>
+      <a href="#properties" data-go="properties">Properties</a>
+      <a href="#about" data-go="about">About us</a>
+      <a href="#contact" data-go="contact">Contact us</a>
+      <a href="#sell" data-go="sell">Sell your property</a>
+    </nav>
+    <div class="foot-contact" data-foot-contact></div>
+  </div>
+  <div class="shell fine"><span data-no-i18n>© <span data-year>2026</span> Your House.</span> <span>Demo preview, not yet the official website.</span></div>
+</footer>
+
+<dialog class="sheet" id="visitSheet" aria-labelledby="sheet-title">
+  <div class="sheet-inner">
+    <div class="sheet-top">
+      <h2 class="display m" id="sheet-title">Book a viewing</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Close">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      </button>
+    </div>
+    <div data-form-slot="sheet"></div>
+  </div>
+</dialog>
+
+<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+  <button class="icon-btn lb-close" type="button" data-lb-close aria-label="Close photo">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+  </button>
+  <button class="lb-nav prev" type="button" data-lb-prev aria-label="Previous photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2L4 8l6 6" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></button>
+  <button class="lb-nav next" type="button" data-lb-next aria-label="Next photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2l6 6-6 6" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<a class="fab" data-wa-general target="_blank" rel="noopener" aria-label="Chat with Your House on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+</a>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
